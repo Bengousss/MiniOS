@@ -1,5 +1,5 @@
 /*
- * scheduler.h - Politiques d'ordonnancement (séparées du moteur, cf. TP4)
+ * scheduler.h - Politiques d'ordonnancement (séparées du moteur)
  *
  * Le noyau ne connaît que deux questions qu'il pose à la politique :
  *   1. select  : quel processus de la file READY élire quand le CPU est libre ?

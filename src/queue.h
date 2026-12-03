@@ -1,5 +1,5 @@
 /*
- * queue.h - File FIFO d'indices de processus (tableau circulaire, cf. TP4 A2)
+ * queue.h - File FIFO d'indices de processus (tableau circulaire)
  *
  * Utilisée pour la file READY, les files d'attente des mutex et des
  * sémaphores. Le retrait au milieu (queue_remove_at) sert aux politiques

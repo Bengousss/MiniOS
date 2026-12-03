@@ -7,7 +7,7 @@
  * principal et passe d'un processus à l'autre par commutation de contexte.
  *
  * Simulation à temps discret : une itération de la boucle = 1 tick.
- * Déroulement d'un tick t (même moteur pour toutes les politiques, cf. TP4) :
+ * Déroulement d'un tick t (même moteur pour toutes les politiques) :
  *
  *   1. admission   : NEW -> READY pour les processus arrivés (contexte créé)
  *   2. réveils I/O : BLOCKED -> READY pour les I/O terminées à t

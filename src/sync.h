@@ -2,7 +2,7 @@
  * sync.h - Mutex et sémaphores de MiniOS
  *
  * Nos mini-processus sont des threads utilisateur (ULT) : on ne peut PAS
- * utiliser pthread_mutex / sem_t (TP3) car un blocage réel bloquerait tout
+ * utiliser pthread_mutex / sem_t car un blocage réel bloquerait tout
  * MiniOS. Ces primitives sont donc implémentées par MiniOS lui-même :
  * un processus qui doit attendre est mis dans la file d'attente de la
  * ressource et passe à l'état BLOCKED ; le noyau gère les transitions.

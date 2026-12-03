@@ -1,7 +1,7 @@
 /*
  * pcb.h - Process Control Block et "programme" d'un mini-processus
  *
- * Un mini-processus est un thread utilisateur simulé (ULT, cf. TP3) :
+ * Un mini-processus est un thread utilisateur simulé (ULT) :
  * il n'existe que dans MiniOS, le noyau Linux/Windows ne le voit pas.
  * Son "code" est une liste d'instructions lue dans le fichier scénario.
  */
@@ -10,7 +10,7 @@
 
 #include "config.h"
 
-/* Les 5 états du modèle classique (TP2) */
+/* Les 5 états du modèle classique */
 typedef enum {
     ST_NEW = 0,
     ST_READY,

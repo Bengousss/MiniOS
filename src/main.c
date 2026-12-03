@@ -78,7 +78,7 @@ static const struct {
 } SCENARIOS[] = {
     {"demo",   "scenarios/demo.txt",   "fonctionnement (I/O, mutex, sémaphore, mémoire, YIELD)"},
     {"famine", "scenarios/famine.txt", "comparaison des algorithmes (famine)"},
-    {"tp4",    "scenarios/tp4.txt",    "validation avec le jeu d'essai du TP4"},
+    {"validation", "scenarios/validation.txt", "calcul pur, résultats vérifiables à la main"},
     {"charge", "scenarios/charge.txt", "robustesse (20 processus)"}
 };
 #define NB_SCENARIOS ((int)(sizeof SCENARIOS / sizeof SCENARIOS[0]))
@@ -157,9 +157,9 @@ static int ask_scenario(char *file, size_t len)
     for (;;) {
         printf("\nScénario :\n");
         for (i = 0; i < NB_SCENARIOS; i++)
-            printf("  %d. %-9s %s\n", i + 1, SCENARIOS[i].name, SCENARIOS[i].desc);
-        printf("  %d. %-9s générer un nouveau scénario\n", NB_SCENARIOS + 1, "aléatoire");
-        printf("  %d. %-9s taper le chemin d'un fichier\n", NB_SCENARIOS + 2, "autre");
+            printf("  %d. %-11s %s\n", i + 1, SCENARIOS[i].name, SCENARIOS[i].desc);
+        printf("  %d. %-12s générer un nouveau scénario\n", NB_SCENARIOS + 1, "aléatoire");
+        printf("  %d. %-11s taper le chemin d'un fichier\n", NB_SCENARIOS + 2, "autre");
         printf("  0. retour au choix de l'algorithme\n");
         c = ask_choice(0, NB_SCENARIOS + 2);
         if (c <= 0)

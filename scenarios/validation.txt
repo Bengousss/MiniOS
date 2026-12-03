@@ -1,5 +1,5 @@
 # ======================================================================
-#  Validation : jeu d'essai du TP4 (calcul pur)
+#  Validation : calcul pur, résultats vérifiables à la main
 #  RR quantum 2 attendu : P3 finit à 5, P2 à 11, P4 à 15, P1 à 16
 # ======================================================================
 # NOM ARRIVEE PRIORITE | programme
