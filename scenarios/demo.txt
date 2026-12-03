@@ -1,0 +1,15 @@
+# ======================================================================
+#  MiniOS - démonstration du fonctionnement
+#  P1 et P2 se disputent le mutex M0, P3 et P4 le sémaphore S0 (1 jeton),
+#  P2, P3 et P5 font des I/O, P4 cède le CPU (YIELD),
+#  P5 oublie de libérer sa mémoire : l'OS la récupère à sa terminaison.
+# ======================================================================
+MUTEX M0
+SEM   S0 1
+
+# NOM ARRIVEE PRIORITE | programme      (priorité 0 = la plus haute)
+P1  0  2 | ALLOC 128 LOCK M0 CPU 3 UNLOCK M0 CPU 2 FREE 0
+P2  1  1 | CPU 1 LOCK M0 CPU 2 UNLOCK M0 IO 3 CPU 1
+P3  2  3 | WAIT S0 IO 4 SIGNAL S0 CPU 2
+P4  3  3 | CPU 1 WAIT S0 CPU 2 SIGNAL S0 YIELD CPU 1
+P5  4  0 | ALLOC 256 CPU 1 IO 2 CPU 1

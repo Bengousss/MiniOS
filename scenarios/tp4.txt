@@ -1,0 +1,9 @@
+# ======================================================================
+#  Validation : jeu d'essai du TP4 (calcul pur)
+#  RR quantum 2 attendu : P3 finit à 5, P2 à 11, P4 à 15, P1 à 16
+# ======================================================================
+# NOM ARRIVEE PRIORITE | programme
+P1  0  2 | CPU 7
+P2  1  1 | CPU 4
+P3  2  3 | CPU 1
+P4  4  2 | CPU 4

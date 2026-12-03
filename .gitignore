@@ -1,0 +1,9 @@
+# Exécutables
+/minios
+*.exe
+*.o
+
+# Fichiers générés par MiniOS
+*_trace.txt
+*_graphique.html
+scenarios/aleatoire.txt
